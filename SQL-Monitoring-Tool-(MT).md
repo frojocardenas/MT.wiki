@@ -3,9 +3,11 @@
 
 MT is a dashboard designed to monitor the CPU and RAM performance of one or more SQL Server databases, along with active logins featuring the latest password reset (if a password reset policy needs to be followed).
 Additionally, it provides information on the top 10 queries for the following metrics:
-CPU
-Duration
-Most executed
+
+* CPU
+* Duration
+* Most executed
+
 Based on these queries, the MT dashboard suggests indexes by analyzing the execution plan.
 
 ![Dashboard sample](https://github.com/frojocardenas/MT/assets/156543311/c7b44441-cc9e-4e06-a067-ba3b19960ca0)
