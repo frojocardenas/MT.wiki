@@ -7,7 +7,8 @@ CPU
 Duration
 Most executed
 Based on these queries, the MT dashboard suggests indexes by analyzing the execution plan.
-![](https://1drv.ms/i/c/0c880c094ffa3a6d/ERl-IwaRSp5OmX5KEqXT6KcBanofnd4UUQEGCb5jQ78Zgw?e=gkAQ75)
+
+![Dashboard sample](https://github.com/frojocardenas/MT/assets/156543311/c7b44441-cc9e-4e06-a067-ba3b19960ca0)
 
 Power BI link: https://app.powerbi.com/links/glFndBD2F8?ctid=e97b4312-5027-4655-b7fe-8af8fbc0d18d&pbi_source=linkShare
 
